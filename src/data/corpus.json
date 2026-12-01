@@ -1,0 +1,1558 @@
+{
+  "books": [
+    {
+      "id": "bukhari",
+      "name": {
+        "ar": "صحيح البخاري",
+        "fr": "Ṣaḥīḥ al-Bukhārī",
+        "en": "Ṣaḥīḥ al-Bukhārī"
+      }
+    },
+    {
+      "id": "muslim",
+      "name": {
+        "ar": "صحيح مسلم",
+        "fr": "Ṣaḥīḥ Muslim",
+        "en": "Ṣaḥīḥ Muslim"
+      }
+    },
+    {
+      "id": "abudawud",
+      "name": {
+        "ar": "سنن أبي داود",
+        "fr": "Sunan Abī Dāwūd",
+        "en": "Sunan Abī Dāwūd"
+      }
+    }
+  ],
+  "people": [
+    {
+      "id": "n4698",
+      "name": {
+        "ar": "الحميدي",
+        "fr": "Al-Ḥumaydī",
+        "en": "Al-Ḥumaydī"
+      },
+      "aliases": [
+        "الحميدي عبد الله بن الزبير"
+      ],
+      "source": "https://sunnah.com/narrator/4698",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة حافظ فقيه ، أجل أصحاب ابن عيينة",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable, mémorisateur et juriste, éminent élève d’Ibn ʿUyaynah.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy, a memoriser and jurist, and a leading student of Ibn ʿUyaynah.",
+        "source": "https://sunnah.com/narrator/4698"
+      }
+    },
+    {
+      "id": "n3443",
+      "name": {
+        "ar": "سفيان بن عيينة",
+        "fr": "Sufyān ibn ʿUyaynah",
+        "en": "Sufyān ibn ʿUyaynah"
+      },
+      "aliases": [
+        "سفيان بن عيينة الهلالي"
+      ],
+      "source": "https://sunnah.com/narrator/3443",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة حافظ فقيه إمام حجة إلا أنه تغير حفظه بأخرة وكان ربما دلس لكن عن الثقات وكان أثبت الناس في عمرو بن دينار",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable et faisant autorité. Sa mémoire a changé à la fin de sa vie. Il pratiquait parfois le tadlīs, auprès de transmetteurs fiables.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy and authoritative. His memory changed late in life. He sometimes practised tadlīs, reporting from reliable transmitters.",
+        "source": "https://sunnah.com/narrator/3443"
+      }
+    },
+    {
+      "id": "n8272",
+      "name": {
+        "ar": "يحيى بن سعيد الأنصاري",
+        "fr": "Yaḥyā ibn Saʿīd al-Anṣārī",
+        "en": "Yaḥyā ibn Saʿīd al-Anṣārī"
+      },
+      "aliases": [
+        "يحيى بن سعيد الأنصاري"
+      ],
+      "source": "https://sunnah.com/narrator/8272",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة ثبت",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable et précis.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy and precise.",
+        "source": "https://sunnah.com/narrator/8272"
+      }
+    },
+    {
+      "id": "n6796",
+      "name": {
+        "ar": "محمد بن إبراهيم التيمي",
+        "fr": "Muḥammad ibn Ibrāhīm al-Taymī",
+        "en": "Muḥammad ibn Ibrāhīm al-Taymī"
+      },
+      "aliases": [
+        "محمد بن إبراهيم القرشي"
+      ],
+      "source": "https://sunnah.com/narrator/6796",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة له أفراد",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable. Certains récits ne sont transmis que par lui.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy. He transmits some reports uniquely.",
+        "source": "https://sunnah.com/narrator/6796"
+      }
+    },
+    {
+      "id": "n5719",
+      "name": {
+        "ar": "علقمة بن وقاص",
+        "fr": "ʿAlqamah ibn Waqqāṣ",
+        "en": "ʿAlqamah ibn Waqqāṣ"
+      },
+      "aliases": [
+        "علقمة بن وقاص العتواري"
+      ],
+      "source": "https://sunnah.com/narrator/5719",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة ثبت أخطأ من زعم أن له صحبة",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable et précis. Ibn Ḥajar rejette son classement parmi les Compagnons.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy and precise. Ibn Ḥajar rejects his classification as a Companion.",
+        "source": "https://sunnah.com/narrator/5719"
+      }
+    },
+    {
+      "id": "n5913",
+      "name": {
+        "ar": "عمر بن الخطاب",
+        "fr": "ʿUmar ibn al-Khaṭṭāb",
+        "en": "ʿUmar ibn al-Khaṭṭāb"
+      },
+      "aliases": [
+        "عمر بن الخطاب العدوي"
+      ],
+      "source": "https://sunnah.com/narrator/5913",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: صحابي مشهور ثاني الخلفاء وأحد العشرة شهد بدرا وما بعدها من الغزوات جم المناقب",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Compagnon illustre, deuxième calife, présent à Badr.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — A prominent Companion, the second caliph, present at Badr.",
+        "source": "https://sunnah.com/narrator/5913"
+      }
+    },
+    {
+      "id": "n5085",
+      "name": {
+        "ar": "عبد الله القعنبي",
+        "fr": "ʿAbd Allāh al-Qaʿnabī",
+        "en": "ʿAbd Allāh al-Qaʿnabī"
+      },
+      "aliases": [
+        "عبد الله بن مسلمة الحارثي"
+      ],
+      "source": "https://sunnah.com/narrator/5085",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة عابد",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable et pieux.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy and devout.",
+        "source": "https://sunnah.com/narrator/5085"
+      }
+    },
+    {
+      "id": "n6659",
+      "name": {
+        "ar": "مالك بن أنس",
+        "fr": "Mālik ibn Anas",
+        "en": "Mālik ibn Anas"
+      },
+      "aliases": [
+        "مالك بن أنس الأصبحي"
+      ],
+      "source": "https://sunnah.com/narrator/6659",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: إمام دار الهجرة رأس المتقنين وكبير المتثبتين",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Imam de Médine, éminent par sa précision et son soin à vérifier.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — The imam of Medina, distinguished for precision and careful verification.",
+        "source": "https://sunnah.com/narrator/6659"
+      }
+    },
+    {
+      "id": "n7248",
+      "name": {
+        "ar": "محمد بن كثير",
+        "fr": "Muḥammad ibn Kathīr",
+        "en": "Muḥammad ibn Kathīr"
+      },
+      "aliases": [
+        "محمد بن كثير العبدي"
+      ],
+      "source": "https://sunnah.com/narrator/7248",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة لم يصب من ضعفه",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable. Ibn Ḥajar conteste l’avis qui le juge faible.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy. Ibn Ḥajar rejects the assessment that he was weak.",
+        "source": "https://sunnah.com/narrator/7248"
+      }
+    },
+    {
+      "id": "n3436",
+      "name": {
+        "ar": "سفيان الثوري",
+        "fr": "Sufyān al-Thawrī",
+        "en": "Sufyān al-Thawrī"
+      },
+      "aliases": [
+        "سفيان الثوري"
+      ],
+      "source": "https://sunnah.com/narrator/3436",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة حافظ ، فقيه عابد إمام حجة وربما دلس",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable, mémorisateur et juriste faisant autorité. Il pratiquait parfois le tadlīs.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy, a memoriser and an authoritative jurist. He sometimes practised tadlīs.",
+        "source": "https://sunnah.com/narrator/3436"
+      }
+    },
+    {
+      "id": "n6460",
+      "name": {
+        "ar": "قتيبة بن سعيد",
+        "fr": "Qutaybah ibn Saʿīd",
+        "en": "Qutaybah ibn Saʿīd"
+      },
+      "aliases": [
+        "قتيبة بن سعيد الثقفي"
+      ],
+      "source": "https://sunnah.com/narrator/6460",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة ثبت",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable et précis.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy and precise.",
+        "source": "https://sunnah.com/narrator/6460"
+      }
+    },
+    {
+      "id": "n3457",
+      "name": {
+        "ar": "أبو الأحوص",
+        "fr": "Abū al-Aḥwaṣ",
+        "en": "Abū al-Aḥwaṣ"
+      },
+      "aliases": [
+        "سلام بن سليم الحنفي"
+      ],
+      "source": "https://sunnah.com/narrator/3457",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة متقن صاحب حديث",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable et précis, homme de hadith.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy and meticulous, a scholar of hadith.",
+        "source": "https://sunnah.com/narrator/3457"
+      }
+    },
+    {
+      "id": "n5526",
+      "name": {
+        "ar": "أبو حصين",
+        "fr": "Abū Ḥaṣīn",
+        "en": "Abū Ḥaṣīn"
+      },
+      "aliases": [
+        "عثمان بن عاصم الأسدي"
+      ],
+      "source": "https://sunnah.com/narrator/5526",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة ثبت سني وربما دلس",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable et précis. Il pratiquait parfois le tadlīs.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy and precise. He sometimes practised tadlīs.",
+        "source": "https://sunnah.com/narrator/5526"
+      }
+    },
+    {
+      "id": "n2840",
+      "name": {
+        "ar": "أبو صالح السمان",
+        "fr": "Abū Ṣāliḥ al-Sammān",
+        "en": "Abū Ṣāliḥ al-Sammān"
+      },
+      "aliases": [
+        "أبو صالح السمان"
+      ],
+      "source": "https://sunnah.com/narrator/2840",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة ثبت",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable et précis.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy and precise.",
+        "source": "https://sunnah.com/narrator/2840"
+      }
+    },
+    {
+      "id": "n4396",
+      "name": {
+        "ar": "أبو هريرة",
+        "fr": "Abū Hurayrah",
+        "en": "Abū Hurayrah"
+      },
+      "aliases": [
+        "أبو هريرة الدوسي"
+      ],
+      "source": "https://sunnah.com/narrator/4396",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: صحابي جليل حافظ مشهور",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Compagnon éminent, réputé pour sa mémorisation.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — An eminent Companion renowned for memorisation.",
+        "source": "https://sunnah.com/narrator/4396"
+      }
+    },
+    {
+      "id": "n2346",
+      "name": {
+        "ar": "حرملة بن يحيى",
+        "fr": "Ḥarmalah ibn Yaḥyā",
+        "en": "Ḥarmalah ibn Yaḥyā"
+      },
+      "aliases": [
+        "حرملة بن يحيى التجيبي"
+      ],
+      "source": "https://sunnah.com/narrator/2346",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: صدوق",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Véridique.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Truthful.",
+        "source": "https://sunnah.com/narrator/2346"
+      }
+    },
+    {
+      "id": "n5147",
+      "name": {
+        "ar": "عبد الله بن وهب",
+        "fr": "ʿAbd Allāh ibn Wahb",
+        "en": "ʿAbd Allāh ibn Wahb"
+      },
+      "aliases": [
+        "عبد الله بن وهب القرشي"
+      ],
+      "source": "https://sunnah.com/narrator/5147",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة حافظ عابد فقيه",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable, mémorisateur, pieux et juriste.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy, a memoriser, devout and a jurist.",
+        "source": "https://sunnah.com/narrator/5147"
+      }
+    },
+    {
+      "id": "n8621",
+      "name": {
+        "ar": "يونس بن يزيد",
+        "fr": "Yūnus ibn Yazīd",
+        "en": "Yūnus ibn Yazīd"
+      },
+      "aliases": [
+        "يونس بن يزيد الأيلي"
+      ],
+      "source": "https://sunnah.com/narrator/8621",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: قال في التهذيب : ثقة إلا أن في روايته عن الزهري وهما قليلا ، وفي غير الزهري خطأ",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable. Ibn Ḥajar relève quelques méprises dans ses récits d’après al-Zuhrī, et des erreurs dans d’autres transmissions.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy. Ibn Ḥajar notes occasional slips in reports from al-Zuhrī and errors in other transmissions.",
+        "source": "https://sunnah.com/narrator/8621"
+      }
+    },
+    {
+      "id": "n7272",
+      "name": {
+        "ar": "ابن شهاب الزهري",
+        "fr": "Ibn Shihāb al-Zuhrī",
+        "en": "Ibn Shihāb al-Zuhrī"
+      },
+      "aliases": [
+        "محمد بن شهاب الزهري"
+      ],
+      "source": "https://sunnah.com/narrator/7272",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: الفقيه الحافظ متفق على جلالته وإتقانه",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Juriste et mémorisateur dont la précision et la stature sont reconnues.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — A jurist and memoriser widely recognised for his standing and precision.",
+        "source": "https://sunnah.com/narrator/7272"
+      }
+    },
+    {
+      "id": "n4903",
+      "name": {
+        "ar": "أبو سلمة بن عبد الرحمن",
+        "fr": "Abū Salamah ibn ʿAbd al-Raḥmān",
+        "en": "Abū Salamah ibn ʿAbd al-Raḥmān"
+      },
+      "aliases": [
+        "أبو سلمة بن عبد الرحمن الزهري"
+      ],
+      "source": "https://sunnah.com/narrator/4903",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة مكثر",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable, transmetteur de nombreux récits.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy, a prolific transmitter.",
+        "source": "https://sunnah.com/narrator/4903"
+      }
+    },
+    {
+      "id": "n8361",
+      "name": {
+        "ar": "يحيى بن يوسف",
+        "fr": "Yaḥyā ibn Yūsuf",
+        "en": "Yaḥyā ibn Yūsuf"
+      },
+      "aliases": [
+        "يحيى بن يوسف الزمي"
+      ],
+      "source": "https://sunnah.com/narrator/8361",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy.",
+        "source": "https://sunnah.com/narrator/8361"
+      }
+    },
+    {
+      "id": "n130",
+      "name": {
+        "ar": "أبو بكر بن عياش",
+        "fr": "Abū Bakr ibn ʿAyyāsh",
+        "en": "Abū Bakr ibn ʿAyyāsh"
+      },
+      "aliases": [
+        "أبو بكر بن عياش الأسدي"
+      ],
+      "source": "https://sunnah.com/narrator/130",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة عابد ولما كبر ساء حفظه ، وكتابه صحيح",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable et pieux. Sa mémoire a décliné dans sa vieillesse, mais son écrit était exact.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy and devout. His memory declined in old age, but his written record was sound.",
+        "source": "https://sunnah.com/narrator/130"
+      }
+    },
+    {
+      "id": "n7660",
+      "name": {
+        "ar": "مكي بن إبراهيم",
+        "fr": "Makkī ibn Ibrāhīm",
+        "en": "Makkī ibn Ibrāhīm"
+      },
+      "aliases": [
+        "مكي بن إبراهيم الحنظلي"
+      ],
+      "source": "https://sunnah.com/narrator/7660",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة ثبت",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable et précis.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy and precise.",
+        "source": "https://sunnah.com/narrator/7660"
+      }
+    },
+    {
+      "id": "n4834",
+      "name": {
+        "ar": "عبد الله بن سعيد",
+        "fr": "ʿAbd Allāh ibn Saʿīd",
+        "en": "ʿAbd Allāh ibn Saʿīd"
+      },
+      "aliases": [
+        "عبد الله بن سعيد الفزاري"
+      ],
+      "source": "https://sunnah.com/narrator/4834",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: صدوق ربما وهم",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Véridique, avec des méprises occasionnelles.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Truthful, with occasional slips.",
+        "source": "https://sunnah.com/narrator/4834"
+      }
+    },
+    {
+      "id": "n3286",
+      "name": {
+        "ar": "سعيد بن أبي هند",
+        "fr": "Saʿīd ibn Abī Hind",
+        "en": "Saʿīd ibn Abī Hind"
+      },
+      "aliases": [
+        "سعيد بن أبي هند الفزاري"
+      ],
+      "source": "https://sunnah.com/narrator/3286",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy.",
+        "source": "https://sunnah.com/narrator/3286"
+      }
+    },
+    {
+      "id": "n4883",
+      "name": {
+        "ar": "عبد الله بن عباس",
+        "fr": "ʿAbd Allāh ibn ʿAbbās",
+        "en": "ʿAbd Allāh ibn ʿAbbās"
+      },
+      "aliases": [
+        "عبد الله بن العباس القرشي"
+      ],
+      "source": "https://sunnah.com/narrator/4883",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: قال في التقريب والإصابة : صحابي ولد قبل الهجرة بثلاث سنين ، ودعا له رسول الله صلى الله عليه وسلم بالفهم في القرآن ، وأحد العبادلة ، من فقهاء الصحابة",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Compagnon et juriste. Le Prophète a prié pour qu’il reçoive la compréhension du Coran.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — A Companion and jurist. The Prophet prayed for him to receive understanding of the Qur’an.",
+        "source": "https://sunnah.com/narrator/4883"
+      }
+    },
+    {
+      "id": "n3410",
+      "name": {
+        "ar": "سعيد بن يحيى",
+        "fr": "Saʿīd ibn Yaḥyā",
+        "en": "Saʿīd ibn Yaḥyā"
+      },
+      "aliases": [
+        "سعيد بن يحيى الأموي"
+      ],
+      "source": "https://sunnah.com/narrator/3410",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة ربما أخطأ",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable, avec des erreurs occasionnelles.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy, with occasional errors.",
+        "source": "https://sunnah.com/narrator/3410"
+      }
+    },
+    {
+      "id": "n8268",
+      "name": {
+        "ar": "يحيى بن سعيد الأموي",
+        "fr": "Yaḥyā ibn Saʿīd al-Umawī",
+        "en": "Yaḥyā ibn Saʿīd al-Umawī"
+      },
+      "aliases": [
+        "يحيى بن سعيد الأموي"
+      ],
+      "source": "https://sunnah.com/narrator/8268",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: صدوق يغرب",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Véridique, il rapporte parfois des récits singuliers.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Truthful, sometimes reporting unusual narrations.",
+        "source": "https://sunnah.com/narrator/8268"
+      }
+    },
+    {
+      "id": "n1840",
+      "name": {
+        "ar": "بريد بن عبد الله",
+        "fr": "Burayd ibn ʿAbd Allāh",
+        "en": "Burayd ibn ʿAbd Allāh"
+      },
+      "aliases": [
+        "بريد بن عبد الله الأشعري"
+      ],
+      "source": "https://sunnah.com/narrator/1840",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة يخطىء قليلا",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable, avec de rares erreurs.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy, with a few errors.",
+        "source": "https://sunnah.com/narrator/1840"
+      }
+    },
+    {
+      "id": "n4108",
+      "name": {
+        "ar": "أبو بردة",
+        "fr": "Abū Burdah",
+        "en": "Abū Burdah"
+      },
+      "aliases": [
+        "أبو بردة بن أبي موسى الأشعري"
+      ],
+      "source": "https://sunnah.com/narrator/4108",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy.",
+        "source": "https://sunnah.com/narrator/4108"
+      }
+    },
+    {
+      "id": "n5021",
+      "name": {
+        "ar": "أبو موسى الأشعري",
+        "fr": "Abū Mūsā al-Ashʿarī",
+        "en": "Abū Mūsā al-Ashʿarī"
+      },
+      "aliases": [
+        "عبد الله بن قيس الأشعري"
+      ],
+      "source": "https://sunnah.com/narrator/5021",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: صحابي مشهور أمره عمر ثم عثمان ، وأحد الحكمين بصفين",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Compagnon renommé auquel ʿUmar puis ʿUthmān confièrent une charge. Il fut l’un des arbitres de Ṣiffīn.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — A well-known Companion whom ʿUmar and then ʿUthmān appointed to office. He was one of the arbitrators at Ṣiffīn.",
+        "source": "https://sunnah.com/narrator/5021"
+      }
+    },
+    {
+      "id": "n6120",
+      "name": {
+        "ar": "عمرو بن خالد",
+        "fr": "ʿAmr ibn Khālid",
+        "en": "ʿAmr ibn Khālid"
+      },
+      "aliases": [
+        "عمرو بن خالد الحراني"
+      ],
+      "source": "https://sunnah.com/narrator/6120",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy.",
+        "source": "https://sunnah.com/narrator/6120"
+      }
+    },
+    {
+      "id": "n6641",
+      "name": {
+        "ar": "الليث بن سعد",
+        "fr": "Al-Layth ibn Saʿd",
+        "en": "Al-Layth ibn Saʿd"
+      },
+      "aliases": [
+        "الليث بن سعد الفهمي"
+      ],
+      "source": "https://sunnah.com/narrator/6641",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة ثبت فقيه إمام مشهور",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable et précis, juriste et imam renommé.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy and precise, a jurist and renowned imam.",
+        "source": "https://sunnah.com/narrator/6641"
+      }
+    },
+    {
+      "id": "n8366",
+      "name": {
+        "ar": "يزيد بن أبي حبيب",
+        "fr": "Yazīd ibn Abī Ḥabīb",
+        "en": "Yazīd ibn Abī Ḥabīb"
+      },
+      "aliases": [
+        "يزيد بن قيس الأزدي"
+      ],
+      "source": "https://sunnah.com/narrator/8366",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة فقيه وكان يرسل",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable et juriste, il transmettait aussi des récits mursal.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy and a jurist. He also transmitted mursal reports.",
+        "source": "https://sunnah.com/narrator/8366"
+      }
+    },
+    {
+      "id": "n7385",
+      "name": {
+        "ar": "أبو الخير",
+        "fr": "Abū al-Khayr",
+        "en": "Abū al-Khayr"
+      },
+      "aliases": [
+        "مرثد بن عبد الله اليزني"
+      ],
+      "source": "https://sunnah.com/narrator/7385",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة فقيه",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable et juriste.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy and a jurist.",
+        "source": "https://sunnah.com/narrator/7385"
+      }
+    },
+    {
+      "id": "n4980",
+      "name": {
+        "ar": "عبد الله بن عمرو",
+        "fr": "ʿAbd Allāh ibn ʿAmr",
+        "en": "ʿAbd Allāh ibn ʿAmr"
+      },
+      "aliases": [
+        "عبد الله بن عمرو السهمي"
+      ],
+      "source": "https://sunnah.com/narrator/4980",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: صحابي أحد السابقين المكثرين من الصحابة وأحد العبادلة الفقهاء",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — L’un des premiers Compagnons, transmetteur de nombreux récits et juriste.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — An early Companion, prolific transmitter and jurist.",
+        "source": "https://sunnah.com/narrator/4980"
+      }
+    },
+    {
+      "id": "n8053",
+      "name": {
+        "ar": "أبو الوليد الطيالسي",
+        "fr": "Abū al-Walīd al-Ṭayālisī",
+        "en": "Abū al-Walīd al-Ṭayālisī"
+      },
+      "aliases": [
+        "هشام بن عبد الملك الباهلي"
+      ],
+      "source": "https://sunnah.com/narrator/8053",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة ثبت",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable et précis.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy and precise.",
+        "source": "https://sunnah.com/narrator/8053"
+      }
+    },
+    {
+      "id": "n3795",
+      "name": {
+        "ar": "شعبة بن الحجاج",
+        "fr": "Shuʿbah ibn al-Ḥajjāj",
+        "en": "Shuʿbah ibn al-Ḥajjāj"
+      },
+      "aliases": [
+        "شعبة بن الحجاج العتكي"
+      ],
+      "source": "https://sunnah.com/narrator/3795",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة حافظ متقن عابد وهو أول من فتش بالعراق عن الرجال وذب عن السنة",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable, mémorisateur précis et pieux.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy, a meticulous memoriser and devout.",
+        "source": "https://sunnah.com/narrator/3795"
+      }
+    },
+    {
+      "id": "n4919",
+      "name": {
+        "ar": "عبد الله بن عبد الله بن جبر",
+        "fr": "ʿAbd Allāh ibn ʿAbd Allāh ibn Jabr",
+        "en": "ʿAbd Allāh ibn ʿAbd Allāh ibn Jabr"
+      },
+      "aliases": [
+        "عبد الله بن عبد الله الأنصاري"
+      ],
+      "source": "https://sunnah.com/narrator/4919",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy.",
+        "source": "https://sunnah.com/narrator/4919"
+      }
+    },
+    {
+      "id": "n720",
+      "name": {
+        "ar": "أنس بن مالك",
+        "fr": "Anas ibn Mālik",
+        "en": "Anas ibn Mālik"
+      },
+      "aliases": [
+        "أنس بن مالك الأنصاري"
+      ],
+      "source": "https://sunnah.com/narrator/720",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: صحابي مشهور",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Compagnon renommé.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — A well-known Companion.",
+        "source": "https://sunnah.com/narrator/720"
+      }
+    },
+    {
+      "id": "n6195",
+      "name": {
+        "ar": "عمرو الناقد",
+        "fr": "ʿAmr al-Nāqid",
+        "en": "ʿAmr al-Nāqid"
+      },
+      "aliases": [
+        "عمرو بن محمد الناقد"
+      ],
+      "source": "https://sunnah.com/narrator/6195",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة حافظ وهم في حديث",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable et mémorisateur. Ibn Ḥajar relève une méprise dans un hadith.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy and a memoriser. Ibn Ḥajar notes a slip in one hadith.",
+        "source": "https://sunnah.com/narrator/6195"
+      }
+    },
+    {
+      "id": "n6579",
+      "name": {
+        "ar": "كثير بن هشام",
+        "fr": "Kathīr ibn Hishām",
+        "en": "Kathīr ibn Hishām"
+      },
+      "aliases": [
+        "كثير بن هشام الكلابي"
+      ],
+      "source": "https://sunnah.com/narrator/6579",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy.",
+        "source": "https://sunnah.com/narrator/6579"
+      }
+    },
+    {
+      "id": "n2143",
+      "name": {
+        "ar": "جعفر بن برقان",
+        "fr": "Jaʿfar ibn Burqān",
+        "en": "Jaʿfar ibn Burqān"
+      },
+      "aliases": [
+        "جعفر بن برقان الكلابي"
+      ],
+      "source": "https://sunnah.com/narrator/2143",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: صدوق يهم في حديث الزهري",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Véridique, avec des méprises dans ses transmissions d’après al-Zuhrī.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Truthful, with slips in his reports from al-Zuhrī.",
+        "source": "https://sunnah.com/narrator/2143"
+      }
+    },
+    {
+      "id": "n8391",
+      "name": {
+        "ar": "يزيد بن الأصم",
+        "fr": "Yazīd ibn al-Aṣamm",
+        "en": "Yazīd ibn al-Aṣamm"
+      },
+      "aliases": [
+        "يزيد بن الأصم العامري"
+      ],
+      "source": "https://sunnah.com/narrator/8391",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة ، يقال : له رؤية ولا يثبت",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable. Ibn Ḥajar juge non établie la tradition selon laquelle il aurait vu le Prophète.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy. Ibn Ḥajar regards the report that he saw the Prophet as unestablished.",
+        "source": "https://sunnah.com/narrator/8391"
+      }
+    },
+    {
+      "id": "n2596",
+      "name": {
+        "ar": "حيوة بن شريح",
+        "fr": "Ḥaywah ibn Shurayḥ",
+        "en": "Ḥaywah ibn Shurayḥ"
+      },
+      "aliases": [
+        "حيوة بن شريح التجيبي"
+      ],
+      "source": "https://sunnah.com/narrator/2596",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة ثبت فقيه زاهد",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable et précis, juriste et ascète.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy and precise, a jurist and ascetic.",
+        "source": "https://sunnah.com/narrator/2596"
+      }
+    },
+    {
+      "id": "n8452",
+      "name": {
+        "ar": "يزيد بن الهاد",
+        "fr": "Yazīd ibn al-Hād",
+        "en": "Yazīd ibn al-Hād"
+      },
+      "aliases": [
+        "يزيد بن الهاد الليثي"
+      ],
+      "source": "https://sunnah.com/narrator/8452",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة مقل",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable, avec peu de transmissions.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy, with few transmissions.",
+        "source": "https://sunnah.com/narrator/8452"
+      }
+    },
+    {
+      "id": "n133",
+      "name": {
+        "ar": "أبو بكر بن حزم",
+        "fr": "Abū Bakr ibn Ḥazm",
+        "en": "Abū Bakr ibn Ḥazm"
+      },
+      "aliases": [
+        "أبو بكر بن عمرو الأنصاري"
+      ],
+      "source": "https://sunnah.com/narrator/133",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة عابد",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable et pieux.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy and devout.",
+        "source": "https://sunnah.com/narrator/133"
+      }
+    },
+    {
+      "id": "n6058",
+      "name": {
+        "ar": "عمرة بنت عبد الرحمن",
+        "fr": "ʿAmrah bint ʿAbd al-Raḥmān",
+        "en": "ʿAmrah bint ʿAbd al-Raḥmān"
+      },
+      "aliases": [
+        "عمرة بنت عبد الرحمن الأنصارية"
+      ],
+      "source": "https://sunnah.com/narrator/6058",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy.",
+        "source": "https://sunnah.com/narrator/6058"
+      }
+    },
+    {
+      "id": "n4049",
+      "name": {
+        "ar": "عائشة بنت أبي بكر",
+        "fr": "ʿĀʾishah bint Abī Bakr",
+        "en": "ʿĀʾishah bint Abī Bakr"
+      },
+      "aliases": [
+        "عائشة بنت أبي بكر الصديق"
+      ],
+      "source": "https://sunnah.com/narrator/4049",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: أم المؤمنين ، أفقه النساء مطلقا ، أفضل أزواج النبي صلى الله عليه وسلم إلا خديجة ففيهما خلاف شهير",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Mère des croyants, distinguée pour sa maîtrise du droit.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Mother of the Believers, distinguished for her knowledge of jurisprudence.",
+        "source": "https://sunnah.com/narrator/4049"
+      }
+    },
+    {
+      "id": "n4591",
+      "name": {
+        "ar": "عبد العزيز الدراوردي",
+        "fr": "ʿAbd al-ʿAzīz al-Darāwardī",
+        "en": "ʿAbd al-ʿAzīz al-Darāwardī"
+      },
+      "aliases": [
+        "عبد العزيز بن محمد الدراوردي"
+      ],
+      "source": "https://sunnah.com/narrator/4591",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: صدوق كان يحدث من كتب غيره فيخطىء",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Véridique. Lorsqu’il transmettait à partir des livres d’autrui, il commettait des erreurs.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Truthful. When transmitting from other people’s books, he made errors.",
+        "source": "https://sunnah.com/narrator/4591"
+      }
+    },
+    {
+      "id": "n1526",
+      "name": {
+        "ar": "العلاء بن عبد الرحمن",
+        "fr": "Al-ʿAlāʾ ibn ʿAbd al-Raḥmān",
+        "en": "Al-ʿAlāʾ ibn ʿAbd al-Raḥmān"
+      },
+      "aliases": [
+        "العلاء بن عبد الرحمن الحرقي"
+      ],
+      "source": "https://sunnah.com/narrator/1526",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: صدوق ربما وهم",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Véridique, avec des méprises occasionnelles.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Truthful, with occasional slips.",
+        "source": "https://sunnah.com/narrator/1526"
+      }
+    },
+    {
+      "id": "n4521",
+      "name": {
+        "ar": "عبد الرحمن بن يعقوب",
+        "fr": "ʿAbd al-Raḥmān ibn Yaʿqūb",
+        "en": "ʿAbd al-Raḥmān ibn Yaʿqūb"
+      },
+      "aliases": [
+        "عبد الرحمن بن يعقوب الجهني"
+      ],
+      "source": "https://sunnah.com/narrator/4521",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy.",
+        "source": "https://sunnah.com/narrator/4521"
+      }
+    },
+    {
+      "id": "n7455",
+      "name": {
+        "ar": "مسلم بن إبراهيم",
+        "fr": "Muslim ibn Ibrāhīm",
+        "en": "Muslim ibn Ibrāhīm"
+      },
+      "aliases": [
+        "مسلم بن إبراهيم الفراهيدي"
+      ],
+      "source": "https://sunnah.com/narrator/7455",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة مأمون مكثر عمي بأخرة",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable, digne de confiance et prolifique. Il a perdu la vue à la fin de sa vie.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy, dependable and prolific. He lost his sight late in life.",
+        "source": "https://sunnah.com/narrator/7455"
+      }
+    },
+    {
+      "id": "n1417",
+      "name": {
+        "ar": "الربيع بن مسلم",
+        "fr": "Al-Rabīʿ ibn Muslim",
+        "en": "Al-Rabīʿ ibn Muslim"
+      },
+      "aliases": [
+        "الربيع بن مسلم القرشي"
+      ],
+      "source": "https://sunnah.com/narrator/1417",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy.",
+        "source": "https://sunnah.com/narrator/1417"
+      }
+    },
+    {
+      "id": "n6971",
+      "name": {
+        "ar": "محمد بن زياد",
+        "fr": "Muḥammad ibn Ziyād",
+        "en": "Muḥammad ibn Ziyād"
+      },
+      "aliases": [
+        "محمد بن زياد القرشي"
+      ],
+      "source": "https://sunnah.com/narrator/6971",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة ثبت ربما أرسل",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable et précis. Il transmettait occasionnellement des récits mursal.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy and precise. He occasionally transmitted mursal reports.",
+        "source": "https://sunnah.com/narrator/6971"
+      }
+    },
+    {
+      "id": "n7721",
+      "name": {
+        "ar": "موسى بن إسماعيل",
+        "fr": "Mūsā ibn Ismāʿīl",
+        "en": "Mūsā ibn Ismāʿīl"
+      },
+      "aliases": [
+        "موسى بن إسماعيل التبوذكي"
+      ],
+      "source": "https://sunnah.com/narrator/7721",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة ثبت ولا التفات إلى قول ابن خراش تكلم الناس فيه",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable et précis. Ibn Ḥajar écarte la réserve rapportée par Ibn Khirāsh.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy and precise. Ibn Ḥajar dismisses the reservation reported by Ibn Khirāsh.",
+        "source": "https://sunnah.com/narrator/7721"
+      }
+    },
+    {
+      "id": "n2492",
+      "name": {
+        "ar": "حماد بن سلمة",
+        "fr": "Ḥammād ibn Salamah",
+        "en": "Ḥammād ibn Salamah"
+      },
+      "aliases": [
+        "حماد بن سلمة البصري"
+      ],
+      "source": "https://sunnah.com/narrator/2492",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة عابد أثبت الناس في ثابت وتغير حفظه بأخرة",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable et pieux, particulièrement précis lorsqu’il rapporte de Thābit. Sa mémoire a changé à la fin de sa vie.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy and devout, especially precise when reporting from Thābit. His memory changed late in life.",
+        "source": "https://sunnah.com/narrator/2492"
+      }
+    },
+    {
+      "id": "n2009",
+      "name": {
+        "ar": "ثابت البناني",
+        "fr": "Thābit al-Bunānī",
+        "en": "Thābit al-Bunānī"
+      },
+      "aliases": [
+        "ثابت بن أسلم البناني"
+      ],
+      "source": "https://sunnah.com/narrator/2009",
+      "assessment": {
+        "ar": "ابن حجر العسقلاني: ثقة عابد",
+        "fr": "Ibn Ḥajar al-ʿAsqalānī — Fiable et pieux.",
+        "en": "Ibn Ḥajar al-ʿAsqalānī — Trustworthy and devout.",
+        "source": "https://sunnah.com/narrator/2009"
+      }
+    }
+  ],
+  "occurrences": [
+    {
+      "id": "bukhari-1",
+      "book": "bukhari",
+      "number": "1",
+      "theme": "intentions",
+      "title": {
+        "ar": "الأعمال بالنيات",
+        "fr": "Les actes et les intentions",
+        "en": "Deeds and intentions"
+      },
+      "text": {
+        "ar": "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+        "fr": "Les actes valent par les intentions, et chacun reçoit selon son intention.",
+        "en": "Deeds depend on intentions, and each person receives according to what they intended."
+      },
+      "chain": [
+        "n4698",
+        "n3443",
+        "n8272",
+        "n6796",
+        "n5719",
+        "n5913"
+      ],
+      "source": "https://sunnah.com/bukhari:1",
+      "chapter": {
+        "ar": "باب كَيْفَ كَانَ بَدْءُ الْوَحْىِ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم",
+        "fr": "Le début de la révélation",
+        "en": "The beginning of revelation"
+      },
+      "translationCredit": "Madar al-Isnad",
+      "edition": "Sunnah.com",
+      "isExcerpt": true
+    },
+    {
+      "id": "muslim-1907a",
+      "book": "muslim",
+      "number": "1907a",
+      "theme": "intentions",
+      "title": {
+        "ar": "الأعمال بالنيات",
+        "fr": "Les actes et les intentions",
+        "en": "Deeds and intentions"
+      },
+      "text": {
+        "ar": "إِنَّمَا الأَعْمَالُ بِالنِّيَّةِ وَإِنَّمَا لاِمْرِئٍ مَا نَوَى",
+        "fr": "Les actes valent par l’intention, et chacun reçoit selon son intention.",
+        "en": "Deeds depend on intention, and each person receives according to what they intended."
+      },
+      "chain": [
+        "n5085",
+        "n6659",
+        "n8272",
+        "n6796",
+        "n5719",
+        "n5913"
+      ],
+      "source": "https://sunnah.com/muslim:1907a",
+      "chapter": {
+        "ar": "باب قَوْلِهِ صلى الله عليه وسلم \" إِنَّمَا الأَعْمَالُ بِالنِّيَّةِ.\" وَأَنَّهُ يَدْخُلُ فِيهِ الْغَزْوُ وَغَيْرُهُ مِنَ الأَعْمَالِ",
+        "fr": "L’intention dans les actes",
+        "en": "Intention in deeds"
+      },
+      "translationCredit": "Madar al-Isnad",
+      "edition": "Sunnah.com",
+      "isExcerpt": true
+    },
+    {
+      "id": "abudawud-2201",
+      "book": "abudawud",
+      "number": "2201",
+      "theme": "intentions",
+      "title": {
+        "ar": "الأعمال بالنيات",
+        "fr": "Les actes et les intentions",
+        "en": "Deeds and intentions"
+      },
+      "text": {
+        "ar": "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+        "fr": "Les actes valent par les intentions, et chacun reçoit selon son intention.",
+        "en": "Deeds depend on intentions, and each person receives according to what they intended."
+      },
+      "chain": [
+        "n7248",
+        "n3436",
+        "n8272",
+        "n6796",
+        "n5719",
+        "n5913"
+      ],
+      "source": "https://sunnah.com/abudawud:2201",
+      "chapter": {
+        "ar": "باب فِيمَا عُنِيَ بِهِ الطَّلاَقُ وَالنِّيَّاتُ",
+        "fr": "Les formules de divorce et l’intention",
+        "en": "Divorce expressions and intent"
+      },
+      "translationCredit": "Madar al-Isnad",
+      "edition": "Sunnah.com",
+      "isExcerpt": true
+    },
+    {
+      "id": "bukhari-6018",
+      "book": "bukhari",
+      "number": "6018",
+      "theme": "speech",
+      "title": {
+        "ar": "الكلمة الطيبة وإكرام الضيف",
+        "fr": "La parole et l’hospitalité",
+        "en": "Speech and hospitality"
+      },
+      "text": {
+        "ar": "وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+        "fr": "Et que celui qui croit en Dieu et au Jour dernier dise du bien ou garde le silence.",
+        "en": "And let whoever believes in God and the Last Day speak good or keep silent."
+      },
+      "chain": [
+        "n6460",
+        "n3457",
+        "n5526",
+        "n2840",
+        "n4396"
+      ],
+      "source": "https://sunnah.com/bukhari:6018",
+      "chapter": {
+        "ar": "باب مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلاَ يُؤْذِ جَارَهُ",
+        "fr": "Préserver son voisin du mal",
+        "en": "Keeping one’s neighbour from harm"
+      },
+      "translationCredit": "Madar al-Isnad",
+      "edition": "Sunnah.com",
+      "isExcerpt": true
+    },
+    {
+      "id": "muslim-47a",
+      "book": "muslim",
+      "number": "47a",
+      "theme": "speech",
+      "title": {
+        "ar": "الكلمة الطيبة وإكرام الضيف",
+        "fr": "La parole et l’hospitalité",
+        "en": "Speech and hospitality"
+      },
+      "text": {
+        "ar": "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+        "fr": "Que celui qui croit en Dieu et au Jour dernier dise du bien ou garde le silence.",
+        "en": "Let whoever believes in God and the Last Day speak good or keep silent."
+      },
+      "chain": [
+        "n2346",
+        "n5147",
+        "n8621",
+        "n7272",
+        "n4903",
+        "n4396"
+      ],
+      "source": "https://sunnah.com/muslim:47a",
+      "chapter": {
+        "ar": "باب الْحَثِّ عَلَى إِكْرَامِ الْجَارِ وَالضَّيْفِ وَلُزُومِ الصَّمْتِ إِلاَّ مِنَ الْخَيْرِ وَكَوْنِ ذَلِكَ كُلِّهِ مِنَ الإِيمَانِ",
+        "fr": "Honorer voisin et invité, parler à bon escient",
+        "en": "Honouring neighbours and guests, and speaking well"
+      },
+      "translationCredit": "Madar al-Isnad",
+      "edition": "Sunnah.com",
+      "isExcerpt": true
+    },
+    {
+      "id": "bukhari-6116",
+      "book": "bukhari",
+      "number": "6116",
+      "theme": "anger",
+      "title": {
+        "ar": "الوصية عند الغضب",
+        "fr": "Un conseil sur la colère",
+        "en": "Advice about anger"
+      },
+      "text": {
+        "ar": "لاَ تَغْضَبْ",
+        "fr": "Ne te mets pas en colère.",
+        "en": "Do not give in to anger."
+      },
+      "chain": [
+        "n8361",
+        "n130",
+        "n5526",
+        "n2840",
+        "n4396"
+      ],
+      "source": "https://sunnah.com/bukhari:6116",
+      "chapter": {
+        "ar": "باب الْحَذَرِ مِنَ الْغَضَبِ",
+        "fr": "Se garder de la colère",
+        "en": "Guarding against anger"
+      },
+      "translationCredit": "Madar al-Isnad",
+      "edition": "Sunnah.com",
+      "isExcerpt": true
+    },
+    {
+      "id": "bukhari-6412",
+      "book": "bukhari",
+      "number": "6412",
+      "theme": "time",
+      "title": {
+        "ar": "الصحة والفراغ",
+        "fr": "La santé et le temps libre",
+        "en": "Health and free time"
+      },
+      "text": {
+        "ar": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ، الصِّحَّةُ وَالْفَرَاغُ",
+        "fr": "Deux bienfaits dont beaucoup de gens perdent le bénéfice : la santé et le temps libre.",
+        "en": "Two blessings many people lose out on are health and free time."
+      },
+      "chain": [
+        "n7660",
+        "n4834",
+        "n3286",
+        "n4883"
+      ],
+      "source": "https://sunnah.com/bukhari:6412",
+      "chapter": {
+        "ar": "باب مَا جَاءَ فِي الرِّقَاقِ وَأَنْ لاَ عَيْشَ إِلاَّ عَيْشُ الآخِرَةِ",
+        "fr": "La santé et le temps libre",
+        "en": "Health and free time"
+      },
+      "translationCredit": "Madar al-Isnad",
+      "edition": "Sunnah.com",
+      "isExcerpt": true
+    },
+    {
+      "id": "bukhari-11",
+      "book": "bukhari",
+      "number": "11",
+      "theme": "harm",
+      "title": {
+        "ar": "سلامة اللسان واليد",
+        "fr": "Préserver autrui du mal",
+        "en": "Keeping others safe"
+      },
+      "text": {
+        "ar": "مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+        "fr": "Celui dont les musulmans sont à l’abri de la langue et de la main.",
+        "en": "One from whose tongue and hand Muslims are safe."
+      },
+      "chain": [
+        "n3410",
+        "n8268",
+        "n1840",
+        "n4108",
+        "n5021"
+      ],
+      "source": "https://sunnah.com/bukhari:11",
+      "chapter": {
+        "ar": "باب أَىُّ الإِسْلاَمِ أَفْضَلُ",
+        "fr": "Qui pratique le mieux l’islam ?",
+        "en": "Whose practice of Islam is best?"
+      },
+      "translationCredit": "Madar al-Isnad",
+      "edition": "Sunnah.com",
+      "isExcerpt": true
+    },
+    {
+      "id": "bukhari-12",
+      "book": "bukhari",
+      "number": "12",
+      "theme": "greetings",
+      "title": {
+        "ar": "إطعام الطعام وإفشاء السلام",
+        "fr": "Nourrir et saluer",
+        "en": "Sharing food and greetings"
+      },
+      "text": {
+        "ar": "تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلاَمَ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ",
+        "fr": "Tu donnes à manger et tu salues ceux que tu connais comme ceux que tu ne connais pas.",
+        "en": "Give people food and greet those you know and those you do not know."
+      },
+      "chain": [
+        "n6120",
+        "n6641",
+        "n8366",
+        "n7385",
+        "n4980"
+      ],
+      "source": "https://sunnah.com/bukhari:12",
+      "chapter": {
+        "ar": "باب إِطْعَامُ الطَّعَامِ مِنَ الإِسْلاَمِ",
+        "fr": "Donner à manger",
+        "en": "Giving people food"
+      },
+      "translationCredit": "Madar al-Isnad",
+      "edition": "Sunnah.com",
+      "isExcerpt": true
+    },
+    {
+      "id": "bukhari-17",
+      "book": "bukhari",
+      "number": "17",
+      "theme": "ansar",
+      "title": {
+        "ar": "حب الأنصار",
+        "fr": "L’amour des Anṣār",
+        "en": "Love of the Anṣār"
+      },
+      "text": {
+        "ar": "آيَةُ الإِيمَانِ حُبُّ الأَنْصَارِ، وَآيَةُ النِّفَاقِ بُغْضُ الأَنْصَارِ",
+        "fr": "Aimer les Anṣār est un signe de foi, et les détester est un signe d’hypocrisie.",
+        "en": "Love of the Anṣār is a sign of faith, and hatred of them is a sign of hypocrisy."
+      },
+      "chain": [
+        "n8053",
+        "n3795",
+        "n4919",
+        "n720"
+      ],
+      "source": "https://sunnah.com/bukhari:17",
+      "chapter": {
+        "ar": "باب عَلاَمَةُ الإِيمَانِ حُبُّ الأَنْصَارِ",
+        "fr": "Aimer les Anṣār",
+        "en": "Loving the Anṣār"
+      },
+      "translationCredit": "Madar al-Isnad",
+      "edition": "Sunnah.com",
+      "isExcerpt": true
+    },
+    {
+      "id": "muslim-2564c",
+      "book": "muslim",
+      "number": "2564c",
+      "theme": "hearts",
+      "title": {
+        "ar": "القلوب والأعمال",
+        "fr": "Les cœurs et les actes",
+        "en": "Hearts and deeds"
+      },
+      "text": {
+        "ar": "إِنَّ اللَّهَ لاَ يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ",
+        "fr": "Dieu ne regarde ni votre apparence ni vos richesses. Il regarde vos cœurs et vos actes.",
+        "en": "God does not look at your appearance or wealth. He looks at your hearts and your deeds."
+      },
+      "chain": [
+        "n6195",
+        "n6579",
+        "n2143",
+        "n8391",
+        "n4396"
+      ],
+      "source": "https://sunnah.com/muslim:2564c",
+      "chapter": {
+        "ar": "باب تَحْرِيمِ ظُلْمِ الْمُسْلِمِ وَخَذْلِهِ وَاحْتِقَارِهِ وَدَمِهِ وَعِرْضِهِ وَمَالِهِ",
+        "fr": "Les droits et l’honneur du musulman",
+        "en": "The Muslim’s rights and honour"
+      },
+      "translationCredit": "Madar al-Isnad",
+      "edition": "Sunnah.com",
+      "isExcerpt": true
+    },
+    {
+      "id": "muslim-2593",
+      "book": "muslim",
+      "number": "2593",
+      "theme": "gentleness",
+      "title": {
+        "ar": "فضل الرفق",
+        "fr": "La valeur de la douceur",
+        "en": "The merit of gentleness"
+      },
+      "text": {
+        "ar": "إِنَّ اللَّهَ رَفِيقٌ يُحِبُّ الرِّفْقَ",
+        "fr": "Dieu est doux et aime la douceur.",
+        "en": "God is gentle and loves gentleness."
+      },
+      "chain": [
+        "n2346",
+        "n5147",
+        "n2596",
+        "n8452",
+        "n133",
+        "n6058",
+        "n4049"
+      ],
+      "source": "https://sunnah.com/muslim:2593",
+      "chapter": {
+        "ar": "باب فَضْلِ الرِّفْقِ",
+        "fr": "Le mérite de la douceur",
+        "en": "The merit of gentleness"
+      },
+      "translationCredit": "Madar al-Isnad",
+      "edition": "Sunnah.com",
+      "isExcerpt": true
+    },
+    {
+      "id": "abudawud-4874",
+      "book": "abudawud",
+      "number": "4874",
+      "theme": "backbiting",
+      "title": {
+        "ar": "معنى الغيبة",
+        "fr": "La médisance",
+        "en": "Backbiting"
+      },
+      "text": {
+        "ar": "ذِكْرُكَ أَخَاكَ بِمَا يَكْرَهُ",
+        "fr": "Parler de ton frère en des termes qui lui déplaisent.",
+        "en": "Speaking of your brother in a way he dislikes."
+      },
+      "chain": [
+        "n5085",
+        "n4591",
+        "n1526",
+        "n4521",
+        "n4396"
+      ],
+      "source": "https://sunnah.com/abudawud:4874",
+      "chapter": {
+        "ar": "باب فِي الْغِيبَةِ",
+        "fr": "La médisance",
+        "en": "Backbiting"
+      },
+      "translationCredit": "Madar al-Isnad",
+      "edition": "Sunnah.com",
+      "isExcerpt": true
+    },
+    {
+      "id": "abudawud-4811",
+      "book": "abudawud",
+      "number": "4811",
+      "theme": "gratitude",
+      "title": {
+        "ar": "شكر الناس",
+        "fr": "Remercier les gens",
+        "en": "Thanking people"
+      },
+      "text": {
+        "ar": "لاَ يَشْكُرُ اللَّهَ مَنْ لاَ يَشْكُرُ النَّاسَ",
+        "fr": "Qui ne remercie pas les gens ne remercie pas Dieu.",
+        "en": "One who does not thank people does not thank God."
+      },
+      "chain": [
+        "n7455",
+        "n1417",
+        "n6971",
+        "n4396"
+      ],
+      "source": "https://sunnah.com/abudawud:4811",
+      "chapter": {
+        "ar": "باب فِي شُكْرِ الْمَعْرُوفِ",
+        "fr": "Remercier pour une bienveillance",
+        "en": "Gratitude for kindness"
+      },
+      "translationCredit": "Madar al-Isnad",
+      "edition": "Sunnah.com",
+      "isExcerpt": true
+    },
+    {
+      "id": "abudawud-4802",
+      "book": "abudawud",
+      "number": "4802",
+      "theme": "humility",
+      "title": {
+        "ar": "التواضع في أمور الدنيا",
+        "fr": "L’humilité dans les affaires du monde",
+        "en": "Humility in worldly affairs"
+      },
+      "text": {
+        "ar": "حَقٌّ عَلَى اللَّهِ عَزَّ وَجَلَّ أَنْ لاَ يَرْفَعَ شَيْئًا مِنَ الدُّنْيَا إِلاَّ وَضَعَهُ",
+        "fr": "Dieu, puissant et majestueux, a établi que toute chose de ce monde qu’Il élève, Il l’abaisse.",
+        "en": "God, mighty and majestic, has ordained that whatever worldly thing He raises, He brings down."
+      },
+      "chain": [
+        "n7721",
+        "n2492",
+        "n2009",
+        "n720"
+      ],
+      "source": "https://sunnah.com/abudawud:4802",
+      "chapter": {
+        "ar": "باب فِي كَرَاهِيَةِ الرِّفْعَةِ فِي الأُمُورِ",
+        "fr": "L’élévation dans les affaires de ce monde",
+        "en": "Exaltation in worldly matters"
+      },
+      "translationCredit": "Madar al-Isnad",
+      "edition": "Sunnah.com",
+      "isExcerpt": true
+    }
+  ]
+}
