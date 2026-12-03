@@ -3,48 +3,7 @@ import { linkHorizontal } from "d3-shape";
 import gsap from "gsap";
 import { Minus, Plus, Scan, Orbit } from "lucide-react";
 import { person, type Entry, type Lang } from "./model";
-const stars = Array.from({ length: 260 }, (_, i) => ({
-  x: (i * 547 + 29) % 997,
-  y: (i * i * 31 + i * 131) % 337,
-  r: i % 9 === 0 ? 1.35 : 0.65,
-}));
-const traces = [
-  [
-    [10, 190],
-    [66, 133],
-    [118, 155],
-    [176, 81],
-    [228, 110],
-  ],
-  [
-    [650, 9],
-    [702, 62],
-    [786, 39],
-    [850, 76],
-    [931, 36],
-  ],
-  [
-    [16, 310],
-    [83, 288],
-    [147, 316],
-    [196, 283],
-  ],
-  [
-    [710, 265],
-    [769, 297],
-    [805, 249],
-    [870, 271],
-    [911, 235],
-    [993, 260],
-  ],
-  [
-    [307, 29],
-    [355, 55],
-    [410, 27],
-    [482, 60],
-    [528, 23],
-  ],
-];
+import { ParticleField } from "./ParticleField";
 export function SkyMap({
   entry,
   other,
@@ -119,39 +78,11 @@ export function SkyMap({
             <stop stopColor="#f4c776" stopOpacity=".4" />
             <stop offset="1" stopColor="#f4c776" stopOpacity="0" />
           </radialGradient>
-          <pattern
-            id="grid"
-            width="56"
-            height="56"
-            patternUnits="userSpaceOnUse"
-          >
-            <path
-              d="M56 0H0V56"
-              fill="none"
-              stroke="#799abb"
-              strokeOpacity=".06"
-            />
-          </pattern>
         </defs>
-        <rect width="1000" height="337" fill="url(#grid)" />
-        {stars.map((s, i) => (
-          <circle
-            key={i}
-            cx={s.x}
-            cy={s.y}
-            r={s.r}
-            fill={i % 4 ? "#a1bbd3" : "#efd29c"}
-            opacity={0.3 + (i % 6) * 0.1}
-          />
-        ))}
-        {traces.map((a, i) => (
-          <g key={i} stroke="#526982" opacity=".4">
-            <polyline points={a.join(" ")} fill="none" strokeWidth=".7" />
-            {a.map(([x, y]) => (
-              <circle key={x} cx={x} cy={y} r="2" fill="#8095ab" />
-            ))}
-          </g>
-        ))}
+        <ParticleField
+          identity={entry.id + "/" + (other?.id || "")}
+          mirror={l === "ar"}
+        />
         <g transform={`translate(500 168) scale(${zoom}) translate(-500 -168)`}>
           {[entry, ...(other ? [other] : [])].map((a) =>
             a.chain.slice(1).map((id, i) => {
@@ -223,6 +154,20 @@ export function SkyMap({
               >
                 <circle r="30" fill="transparent" />
                 <circle r={sel ? 44 : 23} fill="url(#halo)" />
+                {Array.from({ length: 28 }, (_, i) => {
+                  const angle = (i * Math.PI) / 14;
+                  const radius = (sel ? 25 : 14) + Math.sin(i * 3) * 2;
+                  return (
+                    <circle
+                      key={i}
+                      cx={Math.cos(angle) * radius}
+                      cy={Math.sin(angle) * radius}
+                      r={i % 3 === 0 ? 1.2 : 0.7}
+                      fill="#f3cb8b"
+                      opacity={0.45 + (i % 4) * 0.12}
+                    />
+                  );
+                })}
                 <circle r={sel ? 15 : 8} fill="#272b32" stroke="#bd9b67" />
                 {sel && (
                   <circle
