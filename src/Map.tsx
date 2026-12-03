@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { linkHorizontal } from "d3-shape";
 import gsap from "gsap";
 import { Minus, Plus, Scan, Orbit } from "lucide-react";
-import { person, type Entry, type Lang } from "./model";
+import { person, reportCount, type Entry, type Lang } from "./model";
 import { ParticleField } from "./ParticleField";
 export function SkyMap({
   entry,
@@ -60,7 +60,12 @@ export function SkyMap({
     { source: [number, number]; target: [number, number] },
     [number, number]
   >();
-  const active = hot || entry.chain[Math.floor(entry.chain.length / 2)];
+  const countLabel = (n: number) =>
+    t(
+      `عدد الأحاديث: ${n.toLocaleString("ar")}`,
+      `${n} récit${n > 1 ? "s" : ""}`,
+      `${n} report${n > 1 ? "s" : ""}`,
+    );
   return (
     <div className="sky">
       <svg
@@ -131,13 +136,15 @@ export function SkyMap({
           )}
           {ids.map((id) => {
             const [x, y] = coords.get(id)!,
-              sel = id === active;
+              sel = id === hot,
+              count = reportCount(id),
+              size = Math.min(28, 8 * Math.sqrt(count));
             return (
               <g
                 className="star-node"
                 key={id}
                 role="button"
-                aria-label={person(id).name[l]}
+                aria-label={person(id).name[l] + " · " + countLabel(count)}
                 tabIndex={0}
                 transform={`translate(${x} ${y})`}
                 onFocus={() => H(id)}
@@ -152,11 +159,11 @@ export function SkyMap({
                   }
                 }}
               >
-                <circle r="30" fill="transparent" />
-                <circle r={sel ? 44 : 23} fill="url(#halo)" />
+                <circle r={Math.max(28, size + 9)} fill="transparent" />
+                <circle r={size * (sel ? 4 : 2.8)} fill="url(#halo)" />
                 {Array.from({ length: 28 }, (_, i) => {
                   const angle = (i * Math.PI) / 14;
-                  const radius = (sel ? 25 : 14) + Math.sin(i * 3) * 2;
+                  const radius = size + (sel ? 10 : 6) + Math.sin(i * 3) * 2;
                   return (
                     <circle
                       key={i}
@@ -168,10 +175,10 @@ export function SkyMap({
                     />
                   );
                 })}
-                <circle r={sel ? 15 : 8} fill="#272b32" stroke="#bd9b67" />
+                <circle r={size} fill="#272b32" stroke="#bd9b67" />
                 {sel && (
                   <circle
-                    r="22"
+                    r={size + 9}
                     fill="none"
                     stroke="#be995d"
                     strokeDasharray="2 4"
@@ -185,13 +192,27 @@ export function SkyMap({
                   }
                   fill="#ffdd9b"
                 />
-                <text
-                  y={sel ? 42 : 30}
-                  textAnchor="middle"
-                  fill={sel ? "#ffda96" : "#e6e1d6"}
-                >
-                  {person(id).name[l]}
-                </text>
+                {sel && (
+                  <text
+                    pointerEvents="none"
+                    x={x < 140 ? 12 : x > 860 ? -12 : 0}
+                    y={size + 32}
+                    textAnchor={
+                      x < 140
+                        ? l === "ar"
+                          ? "end"
+                          : "start"
+                        : x > 860
+                          ? l === "ar"
+                            ? "start"
+                            : "end"
+                          : "middle"
+                    }
+                    fill={sel ? "#ffda96" : "#e6e1d6"}
+                  >
+                    {person(id).name[l]} · {countLabel(count)}
+                  </text>
+                )}
               </g>
             );
           })}
@@ -226,7 +247,11 @@ export function SkyMap({
             t("يروي عن", "rapporte de", "narrates from") +
             " " +
             person(entry.chain[entry.chain.indexOf(hot) + 1]).name[l]
-          : t("خطّ الرواية", "Lien de transmission", "Transmission link")}
+          : t(
+              "حجم النقطة يعكس عدد الأحاديث في الموسوعة",
+              "Taille des points · récits distincts du corpus",
+              "Node size · distinct reports in this corpus",
+            )}
       </div>
     </div>
   );

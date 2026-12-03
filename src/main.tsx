@@ -552,6 +552,30 @@ function App() {
                   )}
                 </p>
               )}
+              <h3>
+                {t(
+                  "الأحاديث التي رواها",
+                  "Hadiths transmis",
+                  "Transmitted hadiths",
+                )}
+              </h3>
+              <button
+                className="narrator-hadiths"
+                onClick={() => {
+                  Q("");
+                  go(
+                    l + "/hadiths",
+                    new URLSearchParams({ narrator: selected.id }),
+                  );
+                }}
+              >
+                <BookOpen size={16} />{" "}
+                {t(
+                  "عرض جميع الروايات في الموسوعة",
+                  "Voir toutes ses occurrences dans le corpus",
+                  "View all entries for this narrator",
+                )}
+              </button>
               {related.map((x) => {
                 const i = x.chain.indexOf(selected.id);
                 return (

@@ -31,3 +31,12 @@ export const normalize = (s: string) =>
     .replace(/\p{M}/gu, "")
     .replace(/[أإآ]/g, "ا")
     .toLowerCase();
+
+const themesByNarrator = new Map<string, Set<string>>();
+for (const occurrence of corpus.occurrences) {
+  for (const id of occurrence.chain) {
+    if (!themesByNarrator.has(id)) themesByNarrator.set(id, new Set());
+    themesByNarrator.get(id)!.add(occurrence.theme);
+  }
+}
+export const reportCount = (id: string) => themesByNarrator.get(id)?.size ?? 0;
